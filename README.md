@@ -93,7 +93,7 @@ Ketik command berikut melalui chat Minecraft. Command menggunakan namespace `srv
 Ikuti langkah berikut untuk mengunduh add-on dari GitHub:
 
 1. Buka repository GitHub **Survival Helper**.
-2. Scroll ke bawah sampai menemukan bagian **Tags**.
+2. Scroll ke bawah sampai menemukan bagian **Tags/release**
 3. Pilih tag atau versi yang ingin kamu download.
 4. Pada bagian **Download**, pilih **Source code** lalu download file **.zip**.
 5. Setelah selesai, ubah nama ekstensi file dari `.zip` menjadi `.mcaddon`. Contoh: `Survival_Helper.zip` menjadi `Survival_Helper.mcaddon`.
