@@ -1,0 +1,54 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Survival Helper",
+  "description": "Vein Miner, ShapeMiner, Tree Capitator, Auto Totem, Panen Otomatis, Repair Anvil, Dynamic Light, Off-hand, Glow Ore, Sweep Attack, Grave, Saturation Java, Axe Java, Minimap, Jam, Kompas, Waypoint, Sort, Auto Refill, Magnet, HUD Armor, Replant Pohon, Double Door, Info Tanaman, Gabung Stack Chest, Biaya Lapar",
+  "uuid": "662bf230-199e-4a44-9b68-085ae57a590a",
+  "version": [
+   1,
+   0,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   26,
+   0
+  ]
+ },
+ "modules": [
+  {
+   "type": "data",
+   "uuid": "4b17c627-79a8-4be7-b1c9-bf85abec028c",
+   "version": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "type": "script",
+   "language": "javascript",
+   "entry": "scripts/main.js",
+   "uuid": "3820229e-d797-4856-8f69-3783503e79a0",
+   "version": [
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "module_name": "@minecraft/server",
+   "version": "2.6.0"
+  },
+  {
+   "uuid": "1dcbad15-6ca2-4b25-9c90-63f4dcb7094b",
+   "version": [
+    1,
+    0,
+    0
+   ]
+  }
+ ]
+}

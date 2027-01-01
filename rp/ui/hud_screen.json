@@ -1,0 +1,7115 @@
+{
+ "namespace": "hud",
+ "srv_minimap": {
+  "type": "panel",
+  "anchor_from": "top_right",
+  "anchor_to": "top_right",
+  "offset": [
+   -4,
+   4
+  ],
+  "size": [
+   72,
+   150
+  ],
+  "layer": 40,
+  "controls": [
+   {
+    "frame": {
+     "type": "image",
+     "texture": "textures/map/map_background",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      72,
+      68
+     ],
+     "layer": 1
+    }
+   },
+   {
+    "map1": {
+     "type": "label",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      4,
+      4.4
+     ],
+     "text": "#text",
+     "color": [
+      1,
+      1,
+      1
+     ],
+     "bindings": [
+      {
+       "binding_type": "view",
+       "source_control_name": "data_map1",
+       "source_property_name": "(#preserved_text - 'srvmap:')",
+       "target_property_name": "#text"
+      }
+     ],
+     "line_padding": 6,
+     "shadow": false,
+     "layer": 3,
+     "controls": [
+      {
+       "data_map1": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvmap:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ],
+     "font_size": "small",
+     "font_scale_factor": 0.23
+    }
+   },
+   {
+    "map2": {
+     "type": "label",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      4.115,
+      4.4
+     ],
+     "text": "#text",
+     "color": [
+      1,
+      1,
+      1
+     ],
+     "bindings": [
+      {
+       "binding_type": "view",
+       "source_control_name": "data_map2",
+       "source_property_name": "(#preserved_text - 'srvmap:')",
+       "target_property_name": "#text"
+      }
+     ],
+     "line_padding": 6,
+     "shadow": false,
+     "layer": 3,
+     "controls": [
+      {
+       "data_map2": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvmap:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ],
+     "font_size": "small",
+     "font_scale_factor": 0.23
+    }
+   },
+   {
+    "info": {
+     "type": "label",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      0,
+      89
+     ],
+     "text": "#text",
+     "color": [
+      1,
+      1,
+      1
+     ],
+     "bindings": [
+      {
+       "binding_type": "view",
+       "source_control_name": "data_info",
+       "source_property_name": "(#preserved_text - 'srvinf:')",
+       "target_property_name": "#text"
+      }
+     ],
+     "shadow": true,
+     "font_scale_factor": 0.65,
+     "layer": 3,
+     "controls": [
+      {
+       "data_info": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvinf:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "cursor0": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 6,
+     "controls": [
+      {
+       "data_cursor0": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_cursor0": {
+        "type": "image",
+        "texture": "textures/ui/srv_arrow_0",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         32.5,
+         31
+        ],
+        "size": [
+         7,
+         7
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_cursor0",
+          "source_property_name": "(not ((#preserved_text - '@a0.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "cursor1": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 6,
+     "controls": [
+      {
+       "data_cursor1": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_cursor1": {
+        "type": "image",
+        "texture": "textures/ui/srv_arrow_1",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         32.5,
+         31
+        ],
+        "size": [
+         7,
+         7
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_cursor1",
+          "source_property_name": "(not ((#preserved_text - '@a1.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "cursor2": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 6,
+     "controls": [
+      {
+       "data_cursor2": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_cursor2": {
+        "type": "image",
+        "texture": "textures/ui/srv_arrow_2",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         32.5,
+         31
+        ],
+        "size": [
+         7,
+         7
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_cursor2",
+          "source_property_name": "(not ((#preserved_text - '@a2.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "cursor3": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 6,
+     "controls": [
+      {
+       "data_cursor3": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_cursor3": {
+        "type": "image",
+        "texture": "textures/ui/srv_arrow_3",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         32.5,
+         31
+        ],
+        "size": [
+         7,
+         7
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_cursor3",
+          "source_property_name": "(not ((#preserved_text - '@a3.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "cursor4": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 6,
+     "controls": [
+      {
+       "data_cursor4": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_cursor4": {
+        "type": "image",
+        "texture": "textures/ui/srv_arrow_4",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         32.5,
+         31
+        ],
+        "size": [
+         7,
+         7
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_cursor4",
+          "source_property_name": "(not ((#preserved_text - '@a4.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "cursor5": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 6,
+     "controls": [
+      {
+       "data_cursor5": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_cursor5": {
+        "type": "image",
+        "texture": "textures/ui/srv_arrow_5",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         32.5,
+         31
+        ],
+        "size": [
+         7,
+         7
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_cursor5",
+          "source_property_name": "(not ((#preserved_text - '@a5.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "cursor6": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 6,
+     "controls": [
+      {
+       "data_cursor6": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_cursor6": {
+        "type": "image",
+        "texture": "textures/ui/srv_arrow_6",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         32.5,
+         31
+        ],
+        "size": [
+         7,
+         7
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_cursor6",
+          "source_property_name": "(not ((#preserved_text - '@a6.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "cursor7": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 6,
+     "controls": [
+      {
+       "data_cursor7": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_cursor7": {
+        "type": "image",
+        "texture": "textures/ui/srv_arrow_7",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         32.5,
+         31
+        ],
+        "size": [
+         7,
+         7
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_cursor7",
+          "source_property_name": "(not ((#preserved_text - '@a7.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass0": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass0": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass0": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_0",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass0",
+          "source_property_name": "(not ((#preserved_text - '@k0.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock0": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock0": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock0": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_0",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock0",
+          "source_property_name": "(not ((#preserved_text - '@j0.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass1": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass1": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass1": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_1",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass1",
+          "source_property_name": "(not ((#preserved_text - '@k1.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock1": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock1": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock1": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_1",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock1",
+          "source_property_name": "(not ((#preserved_text - '@j1.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass2": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass2": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass2": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_2",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass2",
+          "source_property_name": "(not ((#preserved_text - '@k2.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock2": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock2": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock2": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_2",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock2",
+          "source_property_name": "(not ((#preserved_text - '@j2.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass3": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass3": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass3": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_3",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass3",
+          "source_property_name": "(not ((#preserved_text - '@k3.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock3": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock3": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock3": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_3",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock3",
+          "source_property_name": "(not ((#preserved_text - '@j3.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass4": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass4": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass4": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_4",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass4",
+          "source_property_name": "(not ((#preserved_text - '@k4.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock4": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock4": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock4": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_4",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock4",
+          "source_property_name": "(not ((#preserved_text - '@j4.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass5": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass5": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass5": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_5",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass5",
+          "source_property_name": "(not ((#preserved_text - '@k5.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock5": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock5": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock5": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_5",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock5",
+          "source_property_name": "(not ((#preserved_text - '@j5.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass6": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass6": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass6": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_6",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass6",
+          "source_property_name": "(not ((#preserved_text - '@k6.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock6": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock6": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock6": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_6",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock6",
+          "source_property_name": "(not ((#preserved_text - '@j6.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass7": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass7": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass7": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_7",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass7",
+          "source_property_name": "(not ((#preserved_text - '@k7.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock7": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock7": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock7": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_7",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock7",
+          "source_property_name": "(not ((#preserved_text - '@j7.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass8": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass8": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass8": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_8",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass8",
+          "source_property_name": "(not ((#preserved_text - '@k8.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock8": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock8": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock8": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_8",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock8",
+          "source_property_name": "(not ((#preserved_text - '@j8.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass9": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass9": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass9": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_9",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass9",
+          "source_property_name": "(not ((#preserved_text - '@k9.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock9": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock9": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock9": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_9",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock9",
+          "source_property_name": "(not ((#preserved_text - '@j9.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass10": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass10": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass10": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_10",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass10",
+          "source_property_name": "(not ((#preserved_text - '@k10.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock10": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock10": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock10": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_10",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock10",
+          "source_property_name": "(not ((#preserved_text - '@j10.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass11": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass11": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass11": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_11",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass11",
+          "source_property_name": "(not ((#preserved_text - '@k11.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock11": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock11": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock11": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_11",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock11",
+          "source_property_name": "(not ((#preserved_text - '@j11.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass12": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass12": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass12": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_12",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass12",
+          "source_property_name": "(not ((#preserved_text - '@k12.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock12": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock12": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock12": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_12",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock12",
+          "source_property_name": "(not ((#preserved_text - '@j12.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass13": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass13": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass13": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_13",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass13",
+          "source_property_name": "(not ((#preserved_text - '@k13.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock13": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock13": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock13": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_13",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock13",
+          "source_property_name": "(not ((#preserved_text - '@j13.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass14": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass14": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass14": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_14",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass14",
+          "source_property_name": "(not ((#preserved_text - '@k14.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock14": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock14": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock14": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_14",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock14",
+          "source_property_name": "(not ((#preserved_text - '@j14.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "compass15": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_compass15": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_compass15": {
+        "type": "image",
+        "texture": "textures/ui/srv_compass_15",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         19,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_compass15",
+          "source_property_name": "(not ((#preserved_text - '@k15.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "clock15": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 2,
+     "controls": [
+      {
+       "data_clock15": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_clock15": {
+        "type": "image",
+        "texture": "textures/ui/srv_clock_15",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         37,
+         71
+        ],
+        "size": [
+         16,
+         16
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_clock15",
+          "source_property_name": "(not ((#preserved_text - '@j15.') = #preserved_text))",
+          "target_property_name": "#visible",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "root_panel": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_front",
+    "value": [
+     {
+      "srv_minimap@hud.srv_minimap": {}
+     },
+     {
+      "srv_armor@hud.srv_armor": {}
+     },
+     {
+      "srv_doll@hud.srv_doll": {}
+     },
+     {
+      "srv_daycoords@hud.srv_daycoords": {}
+     }
+    ]
+   }
+  ]
+ },
+ "srv_armor": {
+  "type": "panel",
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "offset": [
+   4,
+   68
+  ],
+  "size": [
+   90,
+   64
+  ],
+  "layer": 40,
+  "controls": [
+   {
+    "slot_0leather": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_0leather": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_0leather": {
+        "type": "image",
+        "texture": "textures/items/leather_helmet",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         0
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_0leather",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@0leather.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_0chainmail": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_0chainmail": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_0chainmail": {
+        "type": "image",
+        "texture": "textures/items/chainmail_helmet",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         0
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_0chainmail",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@0chainmail.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_0iron": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_0iron": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_0iron": {
+        "type": "image",
+        "texture": "textures/items/iron_helmet",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         0
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_0iron",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@0iron.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_0gold": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_0gold": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_0gold": {
+        "type": "image",
+        "texture": "textures/items/gold_helmet",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         0
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_0gold",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@0gold.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_0diamond": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_0diamond": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_0diamond": {
+        "type": "image",
+        "texture": "textures/items/diamond_helmet",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         0
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_0diamond",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@0diamond.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_0netherite": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_0netherite": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_0netherite": {
+        "type": "image",
+        "texture": "textures/items/netherite_helmet",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         0
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_0netherite",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@0netherite.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_0copper": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_0copper": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_0copper": {
+        "type": "image",
+        "texture": "textures/items/copper_helmet",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         0
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_0copper",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@0copper.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_0turtle": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_0turtle": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_0turtle": {
+        "type": "image",
+        "texture": "textures/items/turtle_helmet",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         0
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_0turtle",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@0turtle.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_1leather": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_1leather": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_1leather": {
+        "type": "image",
+        "texture": "textures/items/leather_chestplate",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         16
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_1leather",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@1leather.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_1chainmail": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_1chainmail": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_1chainmail": {
+        "type": "image",
+        "texture": "textures/items/chainmail_chestplate",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         16
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_1chainmail",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@1chainmail.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_1iron": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_1iron": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_1iron": {
+        "type": "image",
+        "texture": "textures/items/iron_chestplate",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         16
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_1iron",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@1iron.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_1gold": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_1gold": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_1gold": {
+        "type": "image",
+        "texture": "textures/items/gold_chestplate",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         16
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_1gold",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@1gold.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_1diamond": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_1diamond": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_1diamond": {
+        "type": "image",
+        "texture": "textures/items/diamond_chestplate",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         16
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_1diamond",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@1diamond.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_1netherite": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_1netherite": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_1netherite": {
+        "type": "image",
+        "texture": "textures/items/netherite_chestplate",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         16
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_1netherite",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@1netherite.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_1copper": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_1copper": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_1copper": {
+        "type": "image",
+        "texture": "textures/items/copper_chestplate",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         16
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_1copper",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@1copper.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_1elytra": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_1elytra": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_1elytra": {
+        "type": "image",
+        "texture": "textures/items/elytra",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         16
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_1elytra",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@1elytra.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_2leather": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_2leather": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_2leather": {
+        "type": "image",
+        "texture": "textures/items/leather_leggings",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         32
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_2leather",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@2leather.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_2chainmail": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_2chainmail": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_2chainmail": {
+        "type": "image",
+        "texture": "textures/items/chainmail_leggings",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         32
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_2chainmail",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@2chainmail.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_2iron": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_2iron": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_2iron": {
+        "type": "image",
+        "texture": "textures/items/iron_leggings",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         32
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_2iron",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@2iron.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_2gold": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_2gold": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_2gold": {
+        "type": "image",
+        "texture": "textures/items/gold_leggings",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         32
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_2gold",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@2gold.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_2diamond": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_2diamond": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_2diamond": {
+        "type": "image",
+        "texture": "textures/items/diamond_leggings",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         32
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_2diamond",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@2diamond.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_2netherite": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_2netherite": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_2netherite": {
+        "type": "image",
+        "texture": "textures/items/netherite_leggings",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         32
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_2netherite",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@2netherite.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_2copper": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_2copper": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_2copper": {
+        "type": "image",
+        "texture": "textures/items/copper_leggings",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         32
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_2copper",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@2copper.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_3leather": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_3leather": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_3leather": {
+        "type": "image",
+        "texture": "textures/items/leather_boots",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         48
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_3leather",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@3leather.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_3chainmail": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_3chainmail": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_3chainmail": {
+        "type": "image",
+        "texture": "textures/items/chainmail_boots",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         48
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_3chainmail",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@3chainmail.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_3iron": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_3iron": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_3iron": {
+        "type": "image",
+        "texture": "textures/items/iron_boots",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         48
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_3iron",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@3iron.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_3gold": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_3gold": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_3gold": {
+        "type": "image",
+        "texture": "textures/items/gold_boots",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         48
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_3gold",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@3gold.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_3diamond": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_3diamond": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_3diamond": {
+        "type": "image",
+        "texture": "textures/items/diamond_boots",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         48
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_3diamond",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@3diamond.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_3netherite": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_3netherite": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_3netherite": {
+        "type": "image",
+        "texture": "textures/items/netherite_boots",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         48
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_3netherite",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@3netherite.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "slot_3copper": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "controls": [
+      {
+       "data_3copper": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "img_3copper": {
+        "type": "image",
+        "texture": "textures/items/copper_boots",
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         0,
+         48
+        ],
+        "size": [
+         14,
+         14
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "data_3copper",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - '@3copper.') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "txt": {
+     "type": "label",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      17,
+      3
+     ],
+     "text": "#text",
+     "color": [
+      1,
+      1,
+      1
+     ],
+     "bindings": [
+      {
+       "binding_type": "view",
+       "source_control_name": "data_srvarm",
+       "source_property_name": "(#preserved_text - 'srvarm:')",
+       "target_property_name": "#text"
+      }
+     ],
+     "shadow": true,
+     "font_scale_factor": 1.0,
+     "layer": 3,
+     "controls": [
+      {
+       "data_srvarm": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "property_bag": {
+         "#preserved_text": ""
+        },
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string"
+         },
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvarm:') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ],
+     "line_padding": 6
+    }
+   }
+  ]
+ },
+ "srv_bob_up": {
+  "anim_type": "offset",
+  "easing": "in_out_sine",
+  "duration": 1.4,
+  "from": [
+   0,
+   -5
+  ],
+  "to": [
+   0,
+   -6
+  ],
+  "next": "@hud.srv_bob_down"
+ },
+ "srv_bob_down": {
+  "anim_type": "offset",
+  "easing": "in_out_sine",
+  "duration": 1.4,
+  "from": [
+   0,
+   -6
+  ],
+  "to": [
+   0,
+   -5
+  ],
+  "next": "@hud.srv_bob_up"
+ },
+ "srv_doll": {
+  "type": "panel",
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "offset": [
+   4,
+   6
+  ],
+  "size": [
+   34,
+   58
+  ],
+  "layer": 40,
+  "controls": [
+   {
+    "model": {
+     "type": "custom",
+     "renderer": "live_player_renderer",
+     "size": [
+      28,
+      38
+     ],
+     "offset": [
+      0,
+      -5
+     ],
+     "layer": 3,
+     "anims": [
+      "@hud.srv_bob_up"
+     ]
+    }
+   }
+  ]
+ },
+ "srv_daystack": {
+  "type": "stack_panel",
+  "orientation": "horizontal",
+  "size": [
+   "100%c",
+   "100%cm"
+  ],
+  "controls": [
+   {
+    "day_icon": {
+     "type": "panel",
+     "size": [
+      10,
+      10
+     ],
+     "layer": 1,
+     "controls": [
+      {
+       "clock0": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock0": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock0": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_0",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock0",
+             "source_property_name": "(not ((#preserved_text - '@j0.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock1": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock1": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock1": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_1",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock1",
+             "source_property_name": "(not ((#preserved_text - '@j1.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock2": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock2": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock2": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_2",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock2",
+             "source_property_name": "(not ((#preserved_text - '@j2.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock3": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock3": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock3": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_3",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock3",
+             "source_property_name": "(not ((#preserved_text - '@j3.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock4": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock4": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock4": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_4",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock4",
+             "source_property_name": "(not ((#preserved_text - '@j4.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock5": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock5": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock5": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_5",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock5",
+             "source_property_name": "(not ((#preserved_text - '@j5.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock6": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock6": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock6": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_6",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock6",
+             "source_property_name": "(not ((#preserved_text - '@j6.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock7": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock7": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock7": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_7",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock7",
+             "source_property_name": "(not ((#preserved_text - '@j7.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock8": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock8": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock8": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_8",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock8",
+             "source_property_name": "(not ((#preserved_text - '@j8.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock9": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock9": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock9": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_9",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock9",
+             "source_property_name": "(not ((#preserved_text - '@j9.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock10": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock10": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock10": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_10",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock10",
+             "source_property_name": "(not ((#preserved_text - '@j10.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock11": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock11": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock11": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_11",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock11",
+             "source_property_name": "(not ((#preserved_text - '@j11.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock12": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock12": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock12": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_12",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock12",
+             "source_property_name": "(not ((#preserved_text - '@j12.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock13": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock13": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock13": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_13",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock13",
+             "source_property_name": "(not ((#preserved_text - '@j13.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock14": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock14": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock14": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_14",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock14",
+             "source_property_name": "(not ((#preserved_text - '@j14.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "clock15": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_clock15": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_clock15": {
+           "type": "image",
+           "texture": "textures/ui/srv_clock_15",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_clock15",
+             "source_property_name": "(not ((#preserved_text - '@j15.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "day_icon_spacer": {
+     "type": "panel",
+     "size": [
+      3,
+      10
+     ],
+     "layer": 1
+    }
+   },
+   {
+    "day_label": {
+     "type": "label",
+     "layer": 1,
+     "enable_profanity_filter": false,
+     "color": [
+      1,
+      0.6667,
+      0
+     ],
+     "text": "Hari: ",
+     "shadow": true,
+     "bindings": [
+      {
+       "binding_name": "#number_of_days_played_visible",
+       "binding_name_override": "#visible",
+       "binding_condition": "always",
+       "binding_type": "global"
+      }
+     ]
+    }
+   },
+   {
+    "day_number": {
+     "type": "label",
+     "layer": 1,
+     "enable_profanity_filter": false,
+     "color": [
+      1,
+      1,
+      1
+     ],
+     "text": "#day_full_number",
+     "shadow": true,
+     "bindings": [
+      {
+       "binding_name": "#number_of_days_played_visible",
+       "binding_name_override": "#visible",
+       "binding_condition": "always",
+       "binding_type": "global"
+      },
+      {
+       "binding_name": "#number_of_days_played_text",
+       "binding_condition": "always",
+       "binding_type": "global"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "('§z' + #number_of_days_played_text)",
+       "target_property_name": "#number_days_text_prefixed"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "(#number_days_text_prefixed - '-1' - '-2' - '-3' - '-4' - '-5' - '-6' - '-7' - '-8' - '-9')",
+       "target_property_name": "#number_days_text_raw"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "(#number_days_text_raw - '1' - '2' - '3' - '4' - '5' - '6' - '7' - '8' - '9' - '0')",
+       "target_property_name": "#number_days_text_raw_2"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "(#number_days_text_raw - #number_days_text_raw_2)",
+       "target_property_name": "#day_number"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "('§z' + #day_number + '  ')",
+       "target_property_name": "#day_full_number"
+      }
+     ]
+    }
+   },
+   {
+    "coord_icon": {
+     "type": "panel",
+     "size": [
+      10,
+      10
+     ],
+     "layer": 1,
+     "controls": [
+      {
+       "compass0": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass0": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass0": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_0",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass0",
+             "source_property_name": "(not ((#preserved_text - '@k0.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass1": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass1": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass1": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_1",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass1",
+             "source_property_name": "(not ((#preserved_text - '@k1.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass2": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass2": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass2": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_2",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass2",
+             "source_property_name": "(not ((#preserved_text - '@k2.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass3": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass3": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass3": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_3",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass3",
+             "source_property_name": "(not ((#preserved_text - '@k3.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass4": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass4": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass4": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_4",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass4",
+             "source_property_name": "(not ((#preserved_text - '@k4.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass5": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass5": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass5": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_5",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass5",
+             "source_property_name": "(not ((#preserved_text - '@k5.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass6": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass6": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass6": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_6",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass6",
+             "source_property_name": "(not ((#preserved_text - '@k6.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass7": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass7": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass7": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_7",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass7",
+             "source_property_name": "(not ((#preserved_text - '@k7.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass8": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass8": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass8": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_8",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass8",
+             "source_property_name": "(not ((#preserved_text - '@k8.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass9": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass9": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass9": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_9",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass9",
+             "source_property_name": "(not ((#preserved_text - '@k9.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass10": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass10": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass10": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_10",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass10",
+             "source_property_name": "(not ((#preserved_text - '@k10.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass11": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass11": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass11": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_11",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass11",
+             "source_property_name": "(not ((#preserved_text - '@k11.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass12": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass12": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass12": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_12",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass12",
+             "source_property_name": "(not ((#preserved_text - '@k12.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass13": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass13": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass13": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_13",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass13",
+             "source_property_name": "(not ((#preserved_text - '@k13.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass14": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass14": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass14": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_14",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass14",
+             "source_property_name": "(not ((#preserved_text - '@k14.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "compass15": {
+        "type": "panel",
+        "size": [
+         "100%",
+         "100%"
+        ],
+        "layer": 2,
+        "controls": [
+         {
+          "data_compass15": {
+           "type": "panel",
+           "size": [
+            0,
+            0
+           ],
+           "property_bag": {
+            "#preserved_text": ""
+           },
+           "bindings": [
+            {
+             "binding_name": "#hud_title_text_string"
+            },
+            {
+             "binding_name": "#hud_title_text_string",
+             "binding_name_override": "#preserved_text",
+             "binding_condition": "visibility_changed"
+            },
+            {
+             "binding_type": "view",
+             "source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'srvico:') = #hud_title_text_string))",
+             "target_property_name": "#visible"
+            }
+           ]
+          }
+         },
+         {
+          "img_compass15": {
+           "type": "image",
+           "texture": "textures/ui/srv_compass_15",
+           "anchor_from": "top_left",
+           "anchor_to": "top_left",
+           "offset": [
+            0,
+            0
+           ],
+           "size": [
+            10,
+            10
+           ],
+           "bindings": [
+            {
+             "binding_type": "view",
+             "source_control_name": "data_compass15",
+             "source_property_name": "(not ((#preserved_text - '@k15.') = #preserved_text))",
+             "target_property_name": "#visible",
+             "resolve_sibling_scope": true
+            }
+           ]
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "coord_icon_spacer": {
+     "type": "panel",
+     "size": [
+      3,
+      10
+     ],
+     "layer": 1
+    }
+   },
+   {
+    "coord_text": {
+     "type": "label",
+     "layer": 1,
+     "enable_profanity_filter": false,
+     "color": [
+      1,
+      1,
+      1
+     ],
+     "text": "#block_coord",
+     "shadow": true,
+     "bindings": [
+      {
+       "binding_name": "#player_position_visible",
+       "binding_name_override": "#visible",
+       "binding_condition": "always",
+       "binding_type": "global"
+      },
+      {
+       "binding_name": "#player_position_text",
+       "binding_condition": "always",
+       "binding_type": "global"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "(': ' + #player_position_text - ('%.1s' * #player_position_text + ': ') - ('%.2s' * #player_position_text + ': ') - ('%.3s' * #player_position_text + ': ') - ('%.4s' * #player_position_text + ': ') - ('%.5s' * #player_position_text + ': ') - ('%.6s' * #player_position_text + ': ') - ('%.7s' * #player_position_text + ': ') - ('%.8s' * #player_position_text + ': ') - ('%.9s' * #player_position_text + ': ') - ('%.10s' * #player_position_text + ': ') - ('%.11s' * #player_position_text + ': ') - ('%.12s' * #player_position_text + ': ') - ('%.13s' * #player_position_text + ': ') - ('%.14s' * #player_position_text + ': ') - ('%.15s' * #player_position_text + ': ') - ('%.16s' * #player_position_text + ': ') - ('%.17s' * #player_position_text + ': ') - ('%.18s' * #player_position_text + ': ') - ('%.19s' * #player_position_text + ': ') - ('%.20s' * #player_position_text + ': ') - ('%.21s' * #player_position_text + ': ') - ('%.22s' * #player_position_text + ': ') - ('%.23s' * #player_position_text + ': ') - ('%.24s' * #player_position_text + ': ') - ('%.25s' * #player_position_text + ': ') - ('%.26s' * #player_position_text + ': ') - ('%.27s' * #player_position_text + ': ') - ('%.28s' * #player_position_text + ': ') - ('%.29s' * #player_position_text + ': ') - ('%.30s' * #player_position_text + ': ') - ('%.31s' * #player_position_text + ': ') - ('%.32s' * #player_position_text + ': '))",
+       "target_property_name": "#position_text"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "(#position_text - ': ')",
+       "target_property_name": "#coor_x"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "(#position_text - (': ' + #coor_x + ', '))",
+       "target_property_name": "#coor_y"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "(#position_text - (': ' + #coor_x + ', ' + #coor_y + ', '))",
+       "target_property_name": "#coor_z"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "('§6X: §r' + #coor_x + '  §6Y: §r' + #coor_y + '  §6Z: §r' + #coor_z)",
+       "target_property_name": "#block_coord"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "srv_daycoords": {
+  "type": "panel",
+  "size": [
+   "100%cm",
+   "100%c"
+  ],
+  "anchor_from": "bottom_middle",
+  "anchor_to": "bottom_middle",
+  "offset": [
+   0,
+   -34
+  ],
+  "layer": 2,
+  "controls": [
+   {
+    "stack_panel": {
+     "type": "stack_panel",
+     "size": [
+      "100%cm",
+      "100%c"
+     ],
+     "anchor_from": "bottom_middle",
+     "anchor_to": "bottom_middle",
+     "controls": [
+      {
+       "stack@hud.srv_daystack": {}
+      }
+     ],
+     "bindings": [
+      {
+       "binding_name": "#item_name_text_offset",
+       "binding_name_override": "#offset",
+       "binding_condition": "always"
+      }
+     ]
+    }
+   }
+  ],
+  "bindings": [
+   {
+    "binding_name": "#player_position_visible",
+    "binding_condition": "always",
+    "binding_type": "global"
+   },
+   {
+    "binding_name": "#number_of_days_played_visible",
+    "binding_condition": "always",
+    "binding_type": "global"
+   },
+   {
+    "binding_type": "view",
+    "source_property_name": "(#player_position_visible or #number_of_days_played_visible)",
+    "target_property_name": "#visible"
+   }
+  ]
+ },
+ "root_panel/chat_stack": {
+  "modifications": [
+   {
+    "control_name": "player_position",
+    "operation": "remove"
+   },
+   {
+    "control_name": "number_of_days_played",
+    "operation": "remove"
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "srv:grave",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/grave"
+   },
+   "geometry": {
+    "default": "geometry.srv.grave"
+   },
+   "render_controllers": [
+    "controller.render.srv_grave"
+   ]
+  }
+ }
+}

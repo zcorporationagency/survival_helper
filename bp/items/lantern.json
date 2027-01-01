@@ -1,0 +1,1 @@
+{"format_version": "1.21.100", "minecraft:item": {"description": {"identifier": "srv:off_lantern"}, "components": {"minecraft:icon": "srv_lantern", "minecraft:display_name": {"value": "Lantern (Off-hand)"}, "minecraft:allow_off_hand": true, "minecraft:max_stack_size": 64}}}
